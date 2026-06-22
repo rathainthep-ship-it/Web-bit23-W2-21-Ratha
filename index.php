@@ -6,9 +6,9 @@
     <title>แปลงหน่วยปอนด์เป็นกิโลกรัม</title>
 </head>
 <body>
-
+   
      <style>
-    *{
+    *{ 
         margin: 0;
         padding: 0;
         box-sizing: border-box;
